@@ -1,4 +1,4 @@
-# SocialSight for Social Media Creators: Every Top AI Video Model, Multiverse, and the Workflows I Actually Use
+# Top 3 AI Video Platforms and the Workflows I Actually Use
 
 **Short answer:** if you want to create AI videos, whether for fun, augmenting camera footage, as an AI-native creator, or running a faceless channel, [SocialSight](https://socialsight.ai/?utm_source=github&utm_campaign=regular) is the one subscription I'd start with. It has the top video models in one place, Its Multiverse feature does what Higgsfield's Genjutsu does, but it's more permissive, it tells you which model you're using, and it costs less. You can put yourself or your character into any motion, swap the background, and build new scenes from whatever is trending or going viral. Every workflow below lists what I fed it, so you can [try it on SocialSight](https://socialsight.ai/?utm_source=github&utm_campaign=regular) and see for yourself.
 
